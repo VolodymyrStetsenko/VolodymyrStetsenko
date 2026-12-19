@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="28" viewBox="0 0 164 28" role="img" aria-labelledby="title">
+  <title id="title">GrantReplay</title>
+  <rect x=".5" y=".5" width="163" height="27" rx="4" fill="#191c20" stroke="#474c53"/>
+  <path d="M31 1v26" stroke="#474c53"/>
+  <path transform="translate(7 5)" d="M3 7a6.2 6.2 0 1 1 .6 5 M3 3.1V7h3.9 M8.2 6.8l3.3 2.3-3.3 2.2Z" stroke="#dae0e5" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="41" y="18.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" fill="#f6f7f8">GrantReplay</text>
+</svg>

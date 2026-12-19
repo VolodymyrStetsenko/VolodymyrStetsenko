@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="28" viewBox="0 0 117 28" role="img" aria-labelledby="title">
+  <title id="title">Work with me</title>
+  <rect x=".5" y=".5" width="116" height="27" rx="4" fill="#ebeef0" stroke="#b5bbc1"/>
+  <path d="M97 18l8-8m-7 0h7v7" stroke="#393e42" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="11" y="18.5" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="bold" fill="#16181a">Work with me</text>
+</svg>

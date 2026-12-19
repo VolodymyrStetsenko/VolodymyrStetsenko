@@ -2,22 +2,16 @@
 
 **Security Researcher & Engineer** · Web3 & AI Agents
 
-I review smart contracts, investigate on-chain incidents, and build tools to test whether AI agents stay within the permissions users grant them.
+I review smart contracts, reconstruct on-chain incidents and test whether AI agents stay within their permissions. My work also covers [zero-knowledge proof integrations](https://github.com/VolodymyrStetsenko/ZkBind) and migration to post-quantum cryptography.
 
-I also assess [zero-knowledge proof integrations](https://github.com/VolodymyrStetsenko/ZkBind) and work on migrating legacy systems to post-quantum cryptography.
-
-[Portfolio](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/) · [Work with me](https://github.com/VolodymyrStetsenko/VolodymyrStetsenko/blob/main/WORK_WITH_ME.md) · [LinkedIn](https://www.linkedin.com/in/volodymyrstetsenko/)
+<a href="https://volodymyrstetsenko.github.io/VolodymyrStetsenko/"><img src=".github/profile/portfolio.svg" alt="Portfolio" width="93" height="28" align="absmiddle"></a> &nbsp; <a href="https://github.com/VolodymyrStetsenko/VolodymyrStetsenko/blob/main/WORK_WITH_ME.md"><img src=".github/profile/contact.svg" alt="Work with me" width="117" height="28" align="absmiddle"></a> &nbsp; <a href="https://www.linkedin.com/in/volodymyrstetsenko/"><img src=".github/profile/linkedin.svg" alt="LinkedIn" width="91" height="28" align="absmiddle"></a>
 
 ## Selected Work
 
-**[Security Reviews](https://github.com/VolodymyrStetsenko/SECURITY-REVIEW)**<br>
-Smart contract assessments, including a review of how [RISC Zero verifiers](https://github.com/VolodymyrStetsenko/SECURITY-REVIEW/blob/main/reports/markdown/2026-10-14_RISC-Zero.md) validate receipt claims on Ethereum.
+<a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW"><img src=".github/profile/reviews.svg" alt="Security Reviews" width="164" height="28" align="absmiddle"></a> &nbsp; Smart contract assessments, including [RISC Zero verifiers](https://github.com/VolodymyrStetsenko/SECURITY-REVIEW/blob/main/reports/markdown/2026-10-14_RISC-Zero.md).
 
-**[GrantReplay](https://github.com/VolodymyrStetsenko/GrantReplay)**<br>
-A simulator for AI agent permissions. One extra case revealed a gap in 17 authorization tests. [Run the experiment](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/grantreplay/)
+<a href="https://github.com/VolodymyrStetsenko/GrantReplay"><img src=".github/profile/replay.svg" alt="GrantReplay" width="164" height="28" align="absmiddle"></a> &nbsp; [Replay](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/grantreplay/) 18 synthetic cases across 64 authorization policies.
 
-**[Chainflip Incident](https://github.com/VolodymyrStetsenko/chainflip-2026-11-21-onchain-verification)**<br>
-Reconstruction of the vault theft using [32 checks](https://github.com/VolodymyrStetsenko/chainflip-2026-11-21-onchain-verification/blob/main/results/verification.md) across Ethereum, Bitcoin, and the Chainflip State Chain.
+<a href="https://github.com/VolodymyrStetsenko/chainflip-2026-11-21-onchain-verification"><img src=".github/profile/chainflip.svg" alt="Chainflip Incident" width="164" height="28" align="absmiddle"></a> &nbsp; Tracing a vault theft with [32 checks](https://github.com/VolodymyrStetsenko/chainflip-2026-11-21-onchain-verification/blob/main/results/verification.md) across three chains.
 
-**[Solidity Compiler Study](https://github.com/VolodymyrStetsenko/solidity-0.8.39-recursive-copy-repro)**<br>
-Reproduction of a storage corruption bug in Solidity 0.8.38 and verification of the 0.8.39 fix across four builds.
+<a href="https://github.com/VolodymyrStetsenko/solidity-0.8.39-recursive-copy-repro"><img src=".github/profile/solidity.svg" alt="Solidity Compiler" width="164" height="28" align="absmiddle"></a> &nbsp; Storage corruption in 0.8.38. Fix verified in 0.8.39.

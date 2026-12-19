@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="28" viewBox="0 0 164 28" role="img" aria-labelledby="title">
+  <title id="title">Security Reviews</title>
+  <rect x=".5" y=".5" width="163" height="27" rx="4" fill="#191c20" stroke="#474c53"/>
+  <path d="M31 1v26" stroke="#474c53"/>
+  <path transform="translate(7 5)" d="M9 1.5 15 4v4.6c0 3.5-2.8 6.1-6 7.8-3.2-1.7-6-4.3-6-7.8V4Z M6.4 8.6l1.8 1.9 3.6-3.8" stroke="#dae0e5" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="41" y="18.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" fill="#f6f7f8">Security Reviews</text>
+</svg>

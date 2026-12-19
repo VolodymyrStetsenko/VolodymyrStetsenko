@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="28" viewBox="0 0 164 28" role="img" aria-labelledby="title">
+  <title id="title">Solidity Compiler</title>
+  <rect x=".5" y=".5" width="163" height="27" rx="4" fill="#191c20" stroke="#474c53"/>
+  <path d="M31 1v26" stroke="#474c53"/>
+  <path transform="translate(7 5)" d="M5.2 5 1.4 9l3.8 4 M12.8 5l3.8 4-3.8 4 M10.4 2.5 7.6 15.5" stroke="#dae0e5" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="41" y="18.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" fill="#f6f7f8">Solidity Compiler</text>
+</svg>
