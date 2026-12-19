@@ -9,11 +9,11 @@ I review smart contracts and build tools to test how systems enforce permissions
 
 ### Current research
 
-**[GrantReplay](https://github.com/VolodymyrStetsenko/agent-authority-lab)** &nbsp;·&nbsp; Would a test suite notice if an authorization check disappeared?
+**[GrantReplay](https://github.com/VolodymyrStetsenko/GrantReplay)** &nbsp;·&nbsp; Would a test suite notice if an authorization check disappeared?
 
 In a set of 17 synthetic cases, removing the recipient check changed no decisions. One more case exposed the gap. The payment stayed the same, but the recipient had been removed from the allowed list after approval.
 
-[Read the experiment](https://github.com/VolodymyrStetsenko/agent-authority-lab/blob/main/docs/experiment.md) &nbsp;·&nbsp; [Download the offline demo](https://github.com/VolodymyrStetsenko/agent-authority-lab/raw/main/replay/index.html)
+[Open the demo](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/grantreplay/) &nbsp;·&nbsp; [Read the experiment](https://github.com/VolodymyrStetsenko/GrantReplay/blob/main/docs/experiment.md) &nbsp;·&nbsp; [Offline HTML](https://github.com/VolodymyrStetsenko/GrantReplay/raw/main/replay/index.html)
 
 ### Selected work
 

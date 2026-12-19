@@ -14,7 +14,7 @@ A review can include a threat model, invariants, tests, findings with supporting
 
 I map the permissions of the agent, its tools and the person approving an action. I compare what the user approved with what the system would allow, including changes to recipients, roles, budgets and time limits. The output can include an authorization map, a set of reproducible cases and a regression test plan.
 
-[GrantReplay](https://github.com/VolodymyrStetsenko/agent-authority-lab) illustrates this method with synthetic snapshots. It tests six controls across payments, email and deployments. It runs offline and never executes the proposed action.
+[GrantReplay](https://github.com/VolodymyrStetsenko/GrantReplay) illustrates this method with synthetic snapshots. It tests six controls across payments, email and deployments. It runs offline and never executes the proposed action.
 
 ## On-chain incident reconstruction
 
