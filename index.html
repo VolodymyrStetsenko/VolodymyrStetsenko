@@ -1,248 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Founder-led security reviews for protocols and agentic systems, plus evidence-led on-chain incident reconstruction.">
-    <meta name="theme-color" content="#101311">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Volodymyr Stetsenko | Security Reviews for High-Consequence Systems">
-    <meta property="og:description" content="Protocol security, agentic systems security, and evidence-led incident reconstruction.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/VolodymyrStetsenko/SECURITY-REVIEW/main/.github/media/logo.png">
-    <meta property="og:url" content="https://volodymyrstetsenko.github.io/VolodymyrStetsenko/">
-    <link rel="canonical" href="https://volodymyrstetsenko.github.io/VolodymyrStetsenko/">
-    <link rel="stylesheet" href="styles.css">
-    <title>Volodymyr Stetsenko | Security Reviews for High-Consequence Systems</title>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Volodymyr Stetsenko",
-        "jobTitle": "Security Researcher",
-        "url": "https://volodymyrstetsenko.github.io/VolodymyrStetsenko/",
-        "sameAs": [
-            "https://github.com/VolodymyrStetsenko",
-            "https://www.linkedin.com/in/volodymyrstetsenko/",
-            "https://x.com/volodymyr_sec",
-            "https://www.youtube.com/@Zero2Audit"
-        ],
-        "knowsAbout": [
-            "Protocol security",
-            "Agentic systems security",
-            "Incident reconstruction",
-            "Smart contract security",
-            "Zero-knowledge proof integrations"
-        ]
-    }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Volodymyr Stetsenko — Web3 &amp; AI Agent Security</title>
+  <meta name="description" content="Security research and engineering by Volodymyr Stetsenko. Smart contract reviews, AI agent authorization tests and on-chain incident investigations.">
+  <meta name="theme-color" content="#101311">
+  <meta property="og:title" content="Volodymyr Stetsenko — Security Researcher &amp; Engineer">
+  <meta property="og:type" content="profile">
+  <meta property="og:description" content="Web3 and AI agent security. Explore published reviews, repeatable experiments and incident investigations.">
+  <meta property="og:url" content="https://volodymyrstetsenko.github.io/VolodymyrStetsenko/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/VolodymyrStetsenko/SECURITY-REVIEW/main/.github/media/logo.png">
+  <link rel="canonical" href="https://volodymyrstetsenko.github.io/VolodymyrStetsenko/">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Volodymyr Stetsenko",
+    "jobTitle": "Security Researcher & Engineer",
+    "url": "https://volodymyrstetsenko.github.io/VolodymyrStetsenko/",
+    "sameAs": ["https://github.com/VolodymyrStetsenko", "https://www.linkedin.com/in/volodymyrstetsenko/", "https://x.com/volodymyr_sec", "https://www.youtube.com/@Zero2Audit"],
+    "knowsAbout": ["Web3 security", "Smart contracts", "AI agent authorization", "On-chain incident reconstruction", "Zero-knowledge proof integrations"]
+  }
+  </script>
 </head>
-<body>
-    <header class="site-header">
-        <div class="shell">
-            <a class="wordmark" href="#top" aria-label="Volodymyr Stetsenko home">VS / SECURITY RESEARCH</a>
-            <nav class="site-nav" aria-label="Primary navigation">
-                <a href="#services">Services</a>
-                <a href="#work">Selected work</a>
-                <a href="#method">Method</a>
-                <a href="#contact">Contact</a>
-            </nav>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Volodymyr Stetsenko, home">VS<span>.</span></a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="name">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="tag">Security Researcher &amp; Engineer</p>
+        <h1 id="name">Volodymyr Stetsenko</h1>
+        <h2>Web3 &amp; AI agent security</h2>
+        <p class="intro">I review smart contracts, reconstruct on-chain incidents and build tools to test whether AI agents stay within the permissions people give them.</p>
+        <div class="links"><a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW">Published reviews ↗</a><a href="https://github.com/VolodymyrStetsenko">GitHub ↗</a></div>
+      </div>
+      <img width="228" height="228" src="portrait.png" alt="Volodymyr Stetsenko">
+    </div>
+  </section>
+  <section id="work" class="wrap section" aria-labelledby="work-title">
+    <div class="section-title"><p class="tag">01 / Portfolio</p><h2 id="work-title">Selected work</h2></div>
+    <div class="rows">
+      <article>
+        <div><span class="tag">AI agents</span><h3>GrantReplay</h3></div>
+        <div><p>Would your tests catch a missing authorization check? Compare approval decisions for payments, email and deployments across 64 combinations of six rules.</p>
+        <div class="links"><a href="grantreplay/">Open demo →</a><a href="#research">Read the experiment ↓</a><a href="https://github.com/VolodymyrStetsenko/agent-authority-lab">Source ↗</a></div></div>
+      </article>
+      <article>
+        <div><span class="tag">Web3</span><h3>Smart contract reviews</h3></div>
+        <div><p>Assessments of Solidity contracts, cross-chain controls and zero-knowledge verifiers. Each report defines the code under review and the evidence for its findings.</p>
+        <div class="links"><a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW/blob/main/reports/markdown/2026-10-14_RISC-Zero.md">RISC Zero ↗</a><a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW/blob/main/reports/markdown/2026-10-08_Ethena.md">Ethena ↗</a><a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW">All reports ↗</a></div></div>
+      </article>
+      <article>
+        <div><span class="tag">Incident reconstruction</span><h3>Chainflip</h3></div>
+        <div><p>I compared signing decisions with asset movements on Ethereum, Bitcoin and the Chainflip State Chain. The investigation separates on-chain observations from claims that require other evidence.</p>
+        <div class="links"><a href="https://github.com/VolodymyrStetsenko/chainflip-2026-11-21-onchain-verification/blob/main/decision-to-signature-to-funds.md">Investigation ↗</a><a href="https://github.com/VolodymyrStetsenko/chainflip-2026-11-21-onchain-verification/blob/main/results/verification.md">32 checks ↗</a></div></div>
+      </article>
+      <article>
+        <div><span class="tag">Compiler behaviour</span><h3>Solidity 0.8.39</h3></div>
+        <div><p>An independent reproduction of a reported storage copy defect. I compared the values written by two compiler versions across four build configurations.</p>
+        <div class="links"><a href="https://github.com/VolodymyrStetsenko/solidity-0.8.39-recursive-copy-repro">Reproduction and results ↗</a></div></div>
+      </article>
+    </div>
+  </section>
+  <section id="research" aria-labelledby="study">
+    <div class="wrap section">
+      <div class="section-title"><p class="tag">02 / GrantReplay</p><h2 id="study">One missing test</h2></div>
+      <div class="study">
+        <div>
+          <h3>What if the recipient loses permission after approval?</h3>
+          <p>In my first 17 examples, removing the recipient check changed no decisions. Every payment or message it blocked was already blocked by another rule.</p>
+          <p>In the next example, the payment stayed exactly the same. Only the list of allowed recipients changed. This time, the missing check mattered.</p>
+          <div class="links"><a href="grantreplay/">Try the offline model →</a><a href="https://github.com/VolodymyrStetsenko/agent-authority-lab/blob/main/docs/experiment.md">Method ↗</a></div>
         </div>
-    </header>
-
-    <main id="top">
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="shell">
-                <div class="hero-content">
-                    <p class="eyebrow">Founder-led security research and engineering</p>
-                    <h1 id="hero-title">Security reviews for systems where failure has consequences.</h1>
-                    <p class="hero-summary">I work with protocol teams and builders of tool-using AI systems to examine code, authority, proof, and execution boundaries. When failures occur on-chain, I reconstruct what the available evidence can support and state what remains unresolved.</p>
-                    <div class="actions">
-                        <a class="button button-primary" href="https://www.linkedin.com/in/volodymyrstetsenko/">Discuss an engagement</a>
-                        <a class="button button-secondary" href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW">Review published work</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="scope-strip" aria-label="Practice areas">
-            <div class="shell">
-                <span>Protocol Security</span>
-                <span>Agentic Systems Security</span>
-                <span>Incident Reconstruction</span>
-            </div>
-        </div>
-
-        <section class="section" id="services" aria-labelledby="services-title">
-            <div class="shell">
-                <div class="section-intro">
-                    <p class="section-label">Engagements</p>
-                    <h2 id="services-title">Defined scope. Reproducible evidence. Explicit limits.</h2>
-                    <p>Each engagement begins with the system, revision, authority model, exclusions, and delivery window. The output is designed to support engineering decisions, not to create a false guarantee of safety.</p>
-                </div>
-
-                <div class="service-list">
-                    <article class="service">
-                        <div>
-                            <h3>Protocol Security Review</h3>
-                            <p>For smart contracts, protocol components, and proof-verifier integrations preparing for release or material change.</p>
-                        </div>
-                        <ul>
-                            <li>Architecture and trust-boundary mapping</li>
-                            <li>Authorization, accounting, state-transition, callback, and upgrade analysis</li>
-                            <li>Invariant definition and adversarial testing</li>
-                            <li>Reproducible findings and remediation verification</li>
-                        </ul>
-                    </article>
-
-                    <article class="service">
-                        <div>
-                            <h3>Agentic Systems Security Review</h3>
-                            <p>For AI systems that use tools, retrieve untrusted content, execute code, access sensitive data, or propose consequential actions.</p>
-                        </div>
-                        <ul>
-                            <li>Agent, tool, identity, memory, and authority mapping</li>
-                            <li>Indirect prompt-injection and untrusted-context testing</li>
-                            <li>Tool abuse, data exposure, goal hijacking, and authority escalation</li>
-                            <li>Approval, transaction-policy, evidence, and regression controls</li>
-                        </ul>
-                    </article>
-
-                    <article class="service">
-                        <div>
-                            <h3>Incident Reconstruction</h3>
-                            <p>For confirmed on-chain events requiring a bounded technical record separated from attribution and unsupported narrative.</p>
-                        </div>
-                        <ul>
-                            <li>Transaction chronology and execution-path reconstruction</li>
-                            <li>Committed and attempted asset movement</li>
-                            <li>Contract, proxy, implementation, and state context</li>
-                            <li>Provenance, evidence gaps, limitations, and unresolved questions</li>
-                        </ul>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="work" aria-labelledby="work-title">
-            <div class="shell">
-                <div class="section-intro">
-                    <p class="section-label">Selected work</p>
-                    <h2 id="work-title">Public proof before private claims.</h2>
-                    <p>The portfolio covers completed technical reports, versioned review workflows, agent authority cases, incident-reconstruction infrastructure, proof-integration analysis, and research data engineering.</p>
-                </div>
-
-                <div class="proof-list">
-                    <article class="proof">
-                        <p class="proof-type">Reports</p>
-                        <div>
-                            <h3>Security Reviews</h3>
-                            <p>Published security reviews with scope, findings, and limitations.</p>
-                        </div>
-                        <a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW">View reports</a>
-                    </article>
-
-                    <article class="proof">
-                        <p class="proof-type">Methods</p>
-                        <div>
-                            <h3>Security Review Skills</h3>
-                            <p>Versioned, evidence-gated workflows for EVM, proof-verifier, and zero-knowledge review.</p>
-                        </div>
-                        <a href="https://github.com/VolodymyrStetsenko/skills">View v2.0</a>
-                    </article>
-
-                    <article class="proof">
-                        <p class="proof-type">Agent Security</p>
-                        <div>
-                            <h3>Agent Authority Lab</h3>
-                            <p>Synthetic policy case for recipient substitution and approval binding.</p>
-                        </div>
-                        <a href="https://github.com/VolodymyrStetsenko/agent-authority-lab">View case</a>
-                    </article>
-
-                    <article class="proof">
-                        <p class="proof-type">Incident R&amp;D</p>
-                        <div>
-                            <h3>White Radar</h3>
-                            <p>Read-only EVM incident reconstruction with bounded evidence collection, asset-flow records, and provenance.</p>
-                        </div>
-                        <a href="https://github.com/VolodymyrStetsenko/White-Radar">View system</a>
-                    </article>
-
-                    <article class="proof">
-                        <p class="proof-type">ZK Security</p>
-                        <div>
-                            <h3>ZKBind</h3>
-                            <p>Research prototype for locating Solidity verifier calls and reviewing proof-integration boundaries.</p>
-                        </div>
-                        <a href="https://github.com/VolodymyrStetsenko/ZkBind">View prototype</a>
-                    </article>
-
-                    <article class="proof">
-                        <p class="proof-type">Infrastructure</p>
-                        <div>
-                            <h3>Web3 Security Corpus Builder</h3>
-                            <p>Reproducible collection, content deduplication, FTS5 indexing, and RAG export for local security research.</p>
-                        </div>
-                        <a href="https://github.com/VolodymyrStetsenko/web3-audit-dataset">View pipeline</a>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="method" aria-labelledby="method-title">
-            <div class="shell">
-                <div class="section-intro">
-                    <p class="section-label">Method</p>
-                    <h2 id="method-title">A review process built for traceability.</h2>
-                    <p>Scope and evidence quality control the conclusion. Unsupported hypotheses remain observations; unavailable evidence remains a limitation.</p>
-                </div>
-
-                <div class="process-list">
-                    <article class="process-step">
-                        <p class="step-number">01 / Scope</p>
-                        <h3>Fix the boundary</h3>
-                        <p>Record the revision, architecture, permissions, assumptions, exclusions, and decision the work must support.</p>
-                    </article>
-                    <article class="process-step">
-                        <p class="step-number">02 / Model</p>
-                        <h3>Map authority</h3>
-                        <p>Identify state, trust, proof, tool, identity, and execution boundaries before testing failure paths.</p>
-                    </article>
-                    <article class="process-step">
-                        <p class="step-number">03 / Challenge</p>
-                        <h3>Test concrete paths</h3>
-                        <p>Use source-connected reasoning, adversarial cases, tests, traces, and independent challenge proportional to impact.</p>
-                    </article>
-                    <article class="process-step">
-                        <p class="step-number">04 / Report</p>
-                        <h3>Preserve evidence</h3>
-                        <p>Deliver prioritized findings, reproducible evidence, remediation guidance, and explicit unresolved gaps.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-            <div class="shell contact-grid">
-                <div>
-                    <p class="section-label">Contact</p>
-                    <h2 id="contact-title">Start with the system, revision, and decision you need to make.</h2>
-                    <p class="contact-copy">For a scoped conversation, include the current stage, repository or architecture, target delivery window, and any disclosure constraints. Do not send credentials or private source through a public GitHub issue.</p>
-                </div>
-                <div class="contact-details">
-                    <p><a href="https://www.linkedin.com/in/volodymyrstetsenko/">Discuss an engagement on LinkedIn</a></p>
-                    <p><a href="https://github.com/VolodymyrStetsenko/VolodymyrStetsenko/blob/main/WORK_WITH_ME.md">Read the engagement model</a></p>
-                    <p><a href="https://github.com/VolodymyrStetsenko">Review the complete GitHub portfolio</a></p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="shell">
-            <p>Volodymyr Stetsenko · United Kingdom</p>
-            <p>Defensive and authorized security research.</p>
-        </div>
-    </footer>
+        <figure>
+          <figcaption class="tag">Policy combinations that match every decision</figcaption>
+          <div class="score"><span>Original 17 cases</span><strong>2 <small>/ 64</small></strong></div>
+          <div class="score"><span>With delisting</span><strong>1 <small>/ 64</small></strong></div>
+          <p>Only the complete policy matched all 18 cases. These results describe synthetic inputs. No live agent or payment was involved.</p>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="method" aria-labelledby="tools">
+    <div class="section-title"><p class="tag">03 / Engineering</p><h2 id="tools">Tools &amp; systems</h2></div>
+    <div class="tools">
+      <a href="https://github.com/VolodymyrStetsenko/White-Radar"><strong>WhiteRadar</strong><span>Reads EVM transactions and maps asset movements back to their sources.</span><b>↗</b></a>
+      <a href="https://github.com/VolodymyrStetsenko/ZkBind"><strong>ZKBind</strong><span>Locates potential proof verifier calls in Solidity for manual review.</span><b>↗</b></a>
+      <a href="https://github.com/VolodymyrStetsenko/SecureLedger"><strong>SecureLedger</strong><span>Models double-entry accounting and idempotent transfers in Go and PostgreSQL.</span><b>↗</b></a>
+      <a href="https://github.com/VolodymyrStetsenko/web3-audit-dataset"><strong>Web3 Audit Dataset</strong><span>Collects and indexes security reports for local search.</span><b>↗</b></a>
+      <a href="https://github.com/VolodymyrStetsenko/skills"><strong>Review workflows</strong><span>Organizes evidence from EVM, verifier and circuit reviews.</span><b>↗</b></a>
+    </div>
+  </section>
+  <section id="services" aria-labelledby="contact">
+    <div class="wrap section">
+      <div class="section-title"><p class="tag">04 / Contact</p><h2 id="contact">Work with me</h2></div>
+      <p class="intro">For engineering roles, research collaborations or a security review, tell me about your system and the question you want to answer.</p>
+      <div class="links"><a href="https://www.linkedin.com/in/volodymyrstetsenko/">LinkedIn ↗</a><a href="https://github.com/VolodymyrStetsenko/VolodymyrStetsenko/blob/main/WORK_WITH_ME.md">How I work ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bar"><span>Volodymyr Stetsenko</span><nav aria-label="External profiles"><a href="https://github.com/VolodymyrStetsenko">GitHub</a><a href="https://x.com/volodymyr_sec">X</a><a href="https://www.youtube.com/@Zero2Audit">YouTube</a></nav></div></footer>
 </body>
 </html>
