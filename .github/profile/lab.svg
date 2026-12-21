@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="28" viewBox="0 0 164 28" role="img" aria-labelledby="title">
+  <title id="title">VS Security Lab</title>
+  <rect x=".5" y=".5" width="163" height="27" rx="4" fill="#191c20" stroke="#474c53"/>
+  <path d="M31 1v26" stroke="#474c53"/>
+  <path transform="translate(7 5)" d="M9 1.5 16 4v4c0 4-3 7-7 9-4-2-7-5-7-9V4Z M5.8 8.7l2.3 2.4 4.4-4.6" stroke="#dae0e5" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="41" y="18.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" fill="#f6f7f8">VS Security Lab</text>
+</svg>

@@ -14,6 +14,8 @@ A review can include a threat model, invariants, tests, findings with supporting
 
 I map the permissions of the agent, its tools and the person approving an action. I compare what the user approved with what the system would allow, including changes to recipients, roles, budgets and time limits. The output can include an authorization map, a set of reproducible cases and a regression test plan.
 
+[VS Security Lab](https://github.com/VolodymyrStetsenko/GrantReplay/tree/vs-security-lab/lab) separates the agent’s choice, the policy decision and the recorded effect. In a [document access experiment](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/lab/), a model proposed edit access under a read-only approval. The policy blocked the change.
+
 [GrantReplay](https://github.com/VolodymyrStetsenko/GrantReplay) illustrates this method with synthetic snapshots. It tests six controls across payments, email and deployments. It runs offline and never executes the proposed action.
 
 ## On-chain incident reconstruction
