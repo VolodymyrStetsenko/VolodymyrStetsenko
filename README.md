@@ -8,7 +8,7 @@ I review smart contracts, reconstruct on-chain incidents and test whether AI age
 
 ## Selected Work
 
-<a href="https://github.com/VolodymyrStetsenko/GrantReplay/tree/vs-security-lab/lab"><img src=".github/profile/lab.svg" alt="VS Security Lab" width="164" height="28" align="absmiddle"></a> &nbsp; [Inspect the results](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/lab/) of agent permission tests for files, tokens and credits.
+<a href="https://github.com/VolodymyrStetsenko/VS-Security-Lab"><img src=".github/profile/lab.svg" alt="VS Security Lab" width="164" height="28" align="absmiddle"></a> &nbsp; [Inspect the results](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/lab/) of agent permission tests for files, tokens and credits.
 
 <a href="https://github.com/VolodymyrStetsenko/SECURITY-REVIEW"><img src=".github/profile/reviews.svg" alt="Security Reviews" width="164" height="28" align="absmiddle"></a> &nbsp; Smart contract assessments, including [RISC Zero verifiers](https://github.com/VolodymyrStetsenko/SECURITY-REVIEW/blob/main/reports/markdown/2026-10-14_RISC-Zero.md).
 
